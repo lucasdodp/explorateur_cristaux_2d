@@ -4,6 +4,7 @@ from PyQt6 import QtWidgets
 
 from core.materials import MATERIALS
 from ui.panels.crystal_panel import CrystalPanel
+from ui.panels.phonon_panel import PhononPanel
 from ui.state import AppState
 
 
@@ -22,5 +23,6 @@ class MainWindow(QtWidgets.QMainWindow):
 
         tabs = QtWidgets.QTabWidget()
         tabs.addTab(CrystalPanel(self.state), "① Cristal")
+        tabs.addTab(PhononPanel(self.state), "② Phonons")
         self.setCentralWidget(tabs)
-        self.resize(1400, 600)
+        self.resize(1400, 700)
