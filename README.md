@@ -14,7 +14,7 @@ L'application est construite par versions successives ; chaque version ajoute un
 |---|---|---|
 | v1 Cristal | réseau, réseau réciproque, zone de Brillouin, diffraction | faite |
 | v2 Phonons | dispersion, animation des modes, chaleur spécifique | faite pour le graphène |
-| v3 Bandes | liaisons fortes (graphène, MoS₂), densité d'états | à faire |
+| v3 Bandes | liaisons fortes (graphène, MoS₂), densité d'états | faite |
 | v4 Porteurs | niveau de Fermi, température, dopage, grille | à faire |
 | v5 Transport | conductivité (Drude), effet Hall | à faire |
 | v6 Transistor | caractéristique courant–tension de grille | à faire |
