@@ -232,3 +232,6 @@ desktop.ini
 
 # Generated outputs (screenshots, exported figures)
 sorties/
+
+# Personal study guides (private, never pushed to GitHub)
+guides/

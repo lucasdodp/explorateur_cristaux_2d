@@ -12,7 +12,7 @@ L'application est construite par versions successives ; chaque version ajoute un
 
 | Version | Contenu | État |
 |---|---|---|
-| v1 Cristal | réseau, réseau réciproque, zone de Brillouin, diffraction | en cours |
+| v1 Cristal | réseau, réseau réciproque, zone de Brillouin, diffraction | faite |
 | v2 Phonons | dispersion, animation des modes, chaleur spécifique | à faire |
 | v3 Bandes | liaisons fortes (graphène, MoS₂), densité d'états | à faire |
 | v4 Porteurs | niveau de Fermi, température, dopage, grille | à faire |
@@ -26,6 +26,14 @@ Python 3.12 ou plus récent :
 ```
 pip install -r requirements.txt
 ```
+
+## Lancer l'application
+
+```
+python main.py
+```
+
+Sous Windows, on peut aussi double-cliquer sur `lancer.bat`.
 
 ## Tests
 
